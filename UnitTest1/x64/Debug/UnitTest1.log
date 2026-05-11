@@ -1,0 +1,46 @@
+﻿  pch.cpp
+  UnitTest1.cpp
+D:\Coding\OOP\lab6.7\lab6.7\Array.h(25,41): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab6.7\lab6.7\Array.h(26,25): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab6.7\lab6.7\Array.h(27,54): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab6.7\lab6.7\Array.h(28,56): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab6.7\lab6.7\Array.h(42,36): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab6.7\lab6.7\Array.h(45,37): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab6.7\lab6.7\Array.h(46,49): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab6.7\lab6.7\Array.cpp(8,41): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab6.7\lab6.7\Array.cpp(17,57): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab6.7\lab6.7\Array.cpp(30,59): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab6.7\lab6.7\Array.cpp(43,30): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab6.7\lab6.7\Array.cpp(70,54): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab6.7\lab6.7\Array.cpp(78,66): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab6.7\lab6.7\Array.cpp(86,39): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library D:\Coding\OOP\lab6.7\x64\Debug\UnitTest1.lib and object D:\Coding\OOP\lab6.7\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> D:\Coding\OOP\lab6.7\x64\Debug\UnitTest1.dll
